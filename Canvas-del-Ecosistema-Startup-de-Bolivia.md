@@ -32,11 +32,19 @@ Actividades donde emprendedoras y emprendedores se inspiran, aprenden las mejore
 
 ## Inspirar
 ### medios enfocados en emprendimiento y startups
+* Mapeo del [Ecosistema de Tecnología Digital](https://mapeoticbolivia.org/) en Bolivia
+* [Bolivia Emprende](https://boliviaemprende.com/acerca-de-nosotros), noticias sobre emprendimiento, innovación, liderazgo y actividades que fortalecen a los emprendedores.
 ### eventos inspiracionales para startups
+* [Foro de Tecnología y Mujeres](https://mujeres360.org/foro2021/) son dos días de experiencia inmersiva aprendiendo cómo la tecnología te puede brindar nuevas oportunidades.
 
 ## Sensibilizar
 ### eventos de tecnología para compartir mejores prácticas
+* [Programa Mujeres 360](https://mujeres360.org/programa/) promueve una mayor participación e inserción de mujeres en las áreas tecnológicas en 10 semanas.
+* [Bootcamp Mujeres 360](https://mujeres360.org/bootcamp/) incluye desarrolladora front-end en 3 meses y próximamente en Ciencia de Datos
+
 ### eventos de desarrollo de habilidades y bootcamps para emprendedores
+* Programa de [Liderazgo, Emprendimiento e Innovación](https://boliviaemprende.com/plei) con un entrenamiento de 9 semanas en trabajo colaborativo y construcción de networking, aplicación práctica de tecnología e innovación y desarrollo de habilidades necesarias para emprender con éxito.
+* [24E para Emprendedoras](https://www.taller24e.org/) es un taller para ganar habilidades y ver qué puede hacer la tecnología por ti.
 
 ## Validar
 ### eventos tecnológicos de networking que faciliten el reclutamiento y el matching de cofundadores 
@@ -55,7 +63,8 @@ Actividades donde emprendedoras y emprendedores establecen y formalizan la empre
 ### incubadoras que preparan a las startups para inversión con tutoría avanzada
 
 ## Lanzar
-### aceleradoras con programas de mentores que brindan financiación 
+### aceleradoras con programas de mentores que brindan financiación
+* [SOLYDES Aceleradora](https://www.solydesaceleradora.org/) apoya a startups innovadoras, en etapa temprana y con potencial de alto impacto
 ### eventos tecnológicos que presentan a las startups para inversión
 
 # Facilitando el crecimiento de las startups
@@ -98,6 +107,8 @@ Actividades donde las startups demuestran su utilidad, reciben reconocimiento y 
 ### asociaciones y cámaras que agrupan a startups y empresas
 * [bocap](https://bocap.org/), Asociación Boliviana de Capital Semilla y Emprendedor
 ### think-tanks, organizaciones de políticas, grupos de investigación y abogacía
+* Hub de innovación Universitario [INGNOVATEC](https://ingnovatec.com/) para promover la innovación y emprendimiento en todas las facultades de la UMSA
+* Fundación [Innovación en Empresariado Social](http://www.fundacionies.org/) trabaja para generar sinergias llenar los espacios grises de la ruta del(de la) emprendedor(a) y empresario(a) en Bolivia.
 
 ## Sector público
 ### gobiernos nacionales
