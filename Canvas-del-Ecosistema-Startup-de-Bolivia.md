@@ -64,7 +64,10 @@ Actividades donde emprendedoras y emprendedores establecen y formalizan la empre
 
 ## Lanzar
 ### aceleradoras con programas de mentores que brindan financiación
-* [SOLYDES Aceleradora](https://www.solydesaceleradora.org/) apoya a startups innovadoras, en etapa temprana y con potencial de alto impacto
+* [Pista 8](https://pista8.com/) trabaja con emprendedores e intraemprendedores para despegar startups y aterrizar conocimientos.
+* [SOLYDES Aceleradora](https://www.solydesaceleradora.org/) apoya a startups innovadoras, en etapa temprana y con potencial de alto impacto.
+* [Innova UP](https://web.santacruzinnova.org.bo/innova-up/) promueve el desarrollo de emprendimientos que generen impacto por medio de la innovación.
+
 ### eventos tecnológicos que presentan a las startups para inversión
 
 # Facilitando el crecimiento de las startups
